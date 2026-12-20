@@ -1,0 +1,162 @@
+.profile-container{
+    padding: 25px;
+}
+.profile-header{
+    margin-bottom: 25px;
+}
+.profile-header h1{
+    font-size: 28px;
+    color: #1e293b;
+    margin-bottom: 8px;
+}
+.profile-header p{
+    color: #64748b;
+    font-size: 14px;
+}
+.profile-card{
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    max-width: 700px;
+}
+.profile-card-header{
+    border-bottom: 1px solid #e2e8f0;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+}
+.profile-card-header h2{
+    font-size: 20px;
+    color: #1e293b;
+}
+.profile-details{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.profile-field label{
+    display: block;
+    color: #1e293b;
+    font-size: 15px;
+    font-weight: 500;
+    margin-bottom: 7px;
+}
+.profile-actions{
+    margin-top: 25px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+}
+.profile-actions button{
+    background: #2563eb;
+    color: #ffffff;
+    border: 0;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+.profile-actions button:hover{
+    background: #1d4ed8;
+}
+.change-password-section{
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid #e2e8f0;
+}
+.change-password-section button{
+    background: #2563eb;
+    color: #fff;
+    border: 0;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+.change-password-section button:hover{
+    background: #1d4ed8;
+}
+.change-password-form{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    max-width: 450px;
+}
+.change-password-form input{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: 0;
+}
+.change-password-form input:focus{
+    border-color: #2563eb;
+}
+.change-password-form button{
+    align-self: flex-start;
+}
+.change-password-section p{
+    margin-top: 12px;
+    color: #16a34a;
+    font-size: 14px;
+}
+.profile-loading{
+    text-align: center;
+    font-size: 16px;
+    font-weight: 600;
+    color: #2563eb;
+    padding: 30px;
+}
+.profile-success{
+    color: #16a34a;
+    background: #dcfce7;
+    padding: 10px 15px;
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 12px;
+    border-radius: 6px;
+}
+.change-password-form input{
+    margin-bottom: 10px;
+}
+.change-password-form button{
+    margin-top: 5px;
+}
+
+@media(max-width:1024px){
+    .profile-container{
+        padding: 20px;
+    }
+    .profile-card{
+        max-width: 100%;
+    }
+}
+
+@media(max-width:600px){
+    .profile-container{
+        padding: 15px;
+    }
+    .profile-header h1{
+        font-size: 23px;
+    }
+    .profile-card{
+        padding: 18px;
+    }
+    .profile-card-header h2{
+        font-size: 18px;
+    }
+    .profile-actions{
+        flex-direction: column;
+    }
+    .profile-actions button{
+        width: 100%;
+    }
+    .change-password-form{
+        max-width: 100%;
+    }
+    .change-password-form input{
+        box-sizing: border-box;
+    }
+}
